@@ -6,8 +6,14 @@ dados-reais/
 *.mbox
 
 # Credenciais e configuração local de cada máquina
+# (as de verdade ficam fora do projeto, em %USERPROFILE%\.agente-email\;
+#  estas linhas são uma segunda proteção, caso algum arquivo vá parar aqui por engano)
 .env
 .claude/settings.local.json
+credentials.json
+token.json
+client_secret*.json
+segredos/
 
 # Python
 .venv/

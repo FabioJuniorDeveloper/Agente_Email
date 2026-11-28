@@ -52,6 +52,8 @@ Anotações da aula (minhas), seguidas de como cada ideia aparece no agente de e
 
 Esta parte é uma aplicação das anotações acima ao projeto. Ainda é um plano: nada foi testado.
 
+> Atualização: depois de escrever esta tabela, o projeto passou a usar **tools próprias de leitura** (Gmail API, só leitura) em vez do conector pronto do claude.ai. O Outlook da faculdade foi tentado e não funcionou (veja [`fase-01-resultado.md`](fase-01-resultado.md)). Os nomes `search_threads` e `send_message` abaixo são do conector e servem só como exemplo. Veja [`plano-de-construcao.md`](plano-de-construcao.md).
+
 | Anotação | No agente de e-mails |
 |---|---|
 | **1. Ver e fazer** | *Ver*: buscar e ler e-mails. *Fazer*: criar rascunho, etiquetar, enviar, apagar. As duas famílias têm riscos muito diferentes |

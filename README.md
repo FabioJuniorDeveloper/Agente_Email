@@ -4,7 +4,7 @@ Projeto prático do **bloco 04** do plano de estudo "Agentes IA": um agente que 
 
 O objetivo é aprender na prática o que o bloco 03 ensina: a diferença entre **tool** (o que o agente consegue fazer) e **skill** (como ele deve fazer), e como travar o que não tem volta.
 
-> Status: **planejamento**. Nada foi construído ainda. Veja [`docs/decisoes.md`](docs/decisoes.md).
+> Status: **Fase 2** (as tools de leitura). O Gmail já está conectado, só leitura. Veja o [plano de construção](docs/plano-de-construcao.md) e as [decisões](docs/decisoes.md).
 
 ## O que o agente vai fazer
 
@@ -28,7 +28,8 @@ O objetivo é aprender na prática o que o bloco 03 ensina: a diferença entre *
 
 | Peça do projeto | Bloco |
 |---|---|
-| Conector do Gmail (tools via MCP) | 02 e 08 |
+| Tools próprias de leitura (Gmail API, permissão só de leitura) | 03 |
+| Servidor MCP que expõe as tools ao agente | 08 |
 | Skill de triagem (`.claude/skills/triagem-email/`) | 03 |
 | Instruções e permissões do agente | 05 |
 | Memória (o que o agente aprende dos meus e-mails) | 06 |
@@ -38,6 +39,9 @@ O objetivo é aprender na prática o que o bloco 03 ensina: a diferença entre *
 
 ## Documentação
 
+- [`docs/plano-de-construcao.md`](docs/plano-de-construcao.md): as fases deste projeto.
+- [`docs/fase-01-gmail.md`](docs/fase-01-gmail.md): como o Gmail foi conectado, passo a passo.
+- [`docs/fase-01-resultado.md`](docs/fase-01-resultado.md): o que aprendemos tentando o Outlook da faculdade.
 - [`docs/plano.md`](docs/plano.md): os 10 blocos e onde estou.
 - [`docs/bloco-03-tools-e-skills.md`](docs/bloco-03-tools-e-skills.md): minhas anotações da aula e como cada ideia aparece neste projeto.
 - [`docs/decisoes.md`](docs/decisoes.md): decisões tomadas, propostas e pendentes, e a lista de tools planejada.
