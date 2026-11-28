@@ -1,0 +1,15 @@
+# Nada de e-mail real no Git: relatórios e qualquer coisa gerada a partir da caixa
+relatorios/
+saida/
+dados-reais/
+*.eml
+*.mbox
+
+# Credenciais e configuração local de cada máquina
+.env
+.claude/settings.local.json
+
+# Python
+.venv/
+__pycache__/
+*.pyc
